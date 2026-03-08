@@ -1,0 +1,6 @@
+{
+  "prompt": "A realistic physical scene representing machine learning overfitting: a tailor obsessively stitching an extremely complex patchwork suit onto a mannequin, adding hundreds of tiny unnecessary patches and stitches to perfectly match every wrinkle of the mannequin’s surface. The suit becomes overly intricate and fragile while a simple clean suit hangs unused nearby. Photorealistic studio lighting, cinematic realism, natural environment, highly detailed textures, no text, no diagrams, no symbols.",
+  "model": "DALL·E 3",
+  "concept": "overfitting",
+  "metaphor": "A tailor overfitting a suit perfectly to a mannequin’s wrinkles shows a model memorizing training data instead of generalizing."
+}
